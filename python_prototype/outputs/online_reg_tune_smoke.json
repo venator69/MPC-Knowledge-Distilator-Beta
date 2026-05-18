@@ -1,0 +1,98 @@
+{
+  "csv": "C:\\Users\\denni\\Desktop\\SLAMET\\MPC_model\\MH1.csv",
+  "mode": "online",
+  "feat_cols": [
+    "reproj_error_lag1",
+    "reproj_error_rolling_mean",
+    "inlier_ratio_lag1",
+    "inlier_ratio_trend",
+    "map_inliers_rolling_mean",
+    "velocity_acceleration",
+    "velocity_change_lag1",
+    "feature_spread_trend",
+    "feature_grid_coverage_lag1",
+    "desc_std",
+    "mean_desc_dist",
+    "flag_ok"
+  ],
+  "seq_len": 8,
+  "hidden_size": 24,
+  "trials": 5,
+  "epochs_per_trial": 3,
+  "gap_penalty": 0.35,
+  "gap_tol": 0.004,
+  "best": {
+    "dropout": 0.1289391658314211,
+    "weight_decay": 8.408744168940751e-05,
+    "use_input_batchnorm": true,
+    "max_grad_norm": 0.25,
+    "lr": 0.0015372589767404376,
+    "train_mse": 0.0015068530078965069,
+    "val_mse": 0.0013124443477030888,
+    "gap": 0.00019440866019341803,
+    "score": 0.0013124443477030888,
+    "trial": 2
+  },
+  "all_trials": [
+    {
+      "trial": 2,
+      "dropout": 0.1289391658314211,
+      "weight_decay": 8.408744168940751e-05,
+      "use_input_batchnorm": true,
+      "max_grad_norm": 0.25,
+      "lr": 0.0015372589767404376,
+      "train_mse": 0.0015068530078965069,
+      "val_mse": 0.0013124443477030888,
+      "gap": 0.00019440866019341803,
+      "score": 0.0013124443477030888
+    },
+    {
+      "trial": 4,
+      "dropout": 0.36282913700334796,
+      "weight_decay": 2.6037364521588392e-05,
+      "use_input_batchnorm": false,
+      "max_grad_norm": 2.5,
+      "lr": 0.0012693127395236642,
+      "train_mse": 0.0036728318520206013,
+      "val_mse": 0.0017904364798464868,
+      "gap": 0.0018823953721741145,
+      "score": 0.0017904364798464868
+    },
+    {
+      "trial": 3,
+      "dropout": 0.33480588387672106,
+      "weight_decay": 0.0012110998117280118,
+      "use_input_batchnorm": true,
+      "max_grad_norm": 1.0,
+      "lr": 0.0015979361075007955,
+      "train_mse": 0.0023227870989618944,
+      "val_mse": 0.0019620337336974957,
+      "gap": 0.0003607533652643987,
+      "score": 0.0019620337336974957
+    },
+    {
+      "trial": 1,
+      "dropout": 0.15074855285145225,
+      "weight_decay": 0.0015052290356367068,
+      "use_input_batchnorm": true,
+      "max_grad_norm": 1.5,
+      "lr": 0.0012680988006847358,
+      "train_mse": 0.0019721864558240702,
+      "val_mse": 0.004210449458543122,
+      "gap": -0.0022382630027190514,
+      "score": 0.004210449458543122
+    },
+    {
+      "trial": 0,
+      "dropout": 0.31182803953736515,
+      "weight_decay": 2.884202922239323e-05,
+      "use_input_batchnorm": true,
+      "max_grad_norm": 0.5,
+      "lr": 0.000858465323458418,
+      "train_mse": 0.004344029071619787,
+      "val_mse": 0.004342830821265836,
+      "gap": 1.198250353950242e-06,
+      "score": 0.004342830821265836
+    }
+  ]
+}

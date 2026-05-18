@@ -1,0 +1,38 @@
+{
+  "n_frames": 664,
+  "drift_sebelum": {
+    "mean": 0.03008084236642455,
+    "median": 0.024036268703639507,
+    "std": 0.03982877118554856,
+    "rmse_terhadap_nol": 0.049911803129364746,
+    "mae_terhadap_nol": 0.03008084236642455,
+    "p75": 0.035962571389973164,
+    "p95": 0.06847574822604659,
+    "p99": 0.09260844029486184,
+    "max": 0.7377706170082092
+  },
+  "drift_sesudah": {
+    "mean": 0.004172734268211636,
+    "median": 0.0,
+    "std": 0.026838184001041918,
+    "rmse_terhadap_nol": 0.02716063017948755,
+    "mae_terhadap_nol": 0.004172734268211636,
+    "p75": 0.00012485165643738583,
+    "p95": 0.016741231642663484,
+    "p99": 0.028748960010707387,
+    "max": 0.5266425609588623
+  },
+  "koreksi": {
+    "penurunan_rata_rata_drift_pct": 86.12826656167577,
+    "frac_frame_lebih_baik": 1.0,
+    "mae_residual_sebelum_minus_sesudah": 0.025908108098212916,
+    "rmse_residual_sebelum_minus_sesudah": 0.032031759571304406,
+    "mean_mse_sisa": 0.0010260336212338517
+  },
+  "prediksi_gru_vs_gt": {
+    "mae_pred_vs_sebelum": 0.010560486598413,
+    "rmse_pred_vs_sebelum": 0.02808810323634817,
+    "r2_pred_vs_sebelum": 0.5026627252584484,
+    "korelasi_pearson_pred_sebelum": 0.7815309341223613
+  }
+}
